@@ -1,1 +1,1 @@
-
+LED adalah komponen yang sering dipakai di rangkaian elektronika, mulai dari indikator sampai lampu. LED hanya tahan arus kecil, sekitar 20 mA. Kalau dihubungkan langsung ke sumber tegangan tanpa hambatan, arus akan terlalu besar dan LED cepat rusak. Karena itu LED perlu dipasang resistor pembatas yang nilainya dihitung memakai Hukum Ohm. Menghitung manual dan berulang kali bisa bikin salah. Jadi dibuat program console berbasis menu yang bisa menghitung besaran Hukum Ohm (tegangan, arus, hambatan) sekaligus menentukan nilai resistor pembatas LED dan kondisi arusnya.
