@@ -84,6 +84,10 @@ ALGORITMA:
 10. Jika pilihan bukan 4, tekan Enter lalu kembali ke langkah 3.
 11. Selesai.
 
+FLOWCHART
+<img width="1093" height="1376" alt="image" src="https://github.com/user-attachments/assets/16b6eefe-0fb0-4908-ba79-da2a12474577" />
+
+
 
 
 
