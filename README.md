@@ -2,14 +2,16 @@ PROJECT UTS ALGORITMA PEMROGRAMAN
 
 Analisis Hukum Ohm dan Perancangan Resistor Pembatas LED Berbasis Menu
 
-Nama: Verlita Zepanya Rouli Nababan
-NIM: 2609076052
-Kelas: Genap
-Program Studi: Teknik Elektro
-Mata Kuliah: Algoritma Pemrograman
-Universitas Mulawarman
+- Nama: Verlita Zepanya Rouli Nababan
+- NIM: 2609076052
+- Kelas: Genap
+- Program Studi: Teknik Elektro
+- Mata Kuliah: Algoritma Pemrograman
+- Universitas Mulawarman
+
 
 LATAR BELAKANG:
+
 Dalam bidang Teknik Elektro, Hukum Ohm adalah dasar untuk menghitung hubungan antara tegangan, arus, dan hambatan pada sebuah rangkaian. Salah satu penerapannya yang paling sering ditemui adalah pemasangan LED. LED hanya mampu menerima arus kecil, sekitar 20 mA. Jika LED dihubungkan langsung ke sumber tegangan tanpa hambatan, arus yang mengalir akan terlalu besar sehingga LED cepat panas dan rusak. Karena itu, LED harus dipasang bersama resistor pembatas yang nilainya dihitung terlebih dahulu.
 
 Perhitungan ini jika dilakukan secara manual berulang kali memakan waktu dan mudah terjadi salah hitung, terutama pada konversi satuan dari mA ke A. Oleh karena itu diperlukan program sederhana yang dapat menghitung besaran Hukum Ohm sekaligus menentukan nilai resistor pembatas LED beserta kondisi arusnya. Program dibuat berbasis menu agar mudah digunakan dan dapat dipakai berulang kali tanpa harus dijalankan ulang.
@@ -29,31 +31,31 @@ TUJUAN
 
 ANALISIS KEBUTUHAN
 a. PROSES PERHITUNGAN
-Tegangan: V = I × R
-Arus: I = V / R
-Hambatan: R = V / I
-Konversi arus LED: I = Iled / 1000 (mA menjadi A)
-Resistor pembatas LED: R = (Vs − Vled) / I
-Daya resistor: P = I × I × R
-Klasifikasi arus Hukum Ohm: RENDAH jika I < 0,5 A, SEDANG jika 0,5 A ≤ I ≤ 2 A, TINGGI jika I > 2 A
-Klasifikasi LED: REDUP jika Iled < 10 mA, NORMAL jika 10 mA ≤ Iled ≤ 20 mA, TERLALU TERANG jika Iled > 20 mA
+1. Tegangan: V = I × R
+2. Arus: I = V / R
+3. Hambatan: R = V / I
+4. Konversi arus LED: I = Iled / 1000 (mA menjadi A)
+5. Resistor pembatas LED: R = (Vs − Vled) / I
+6. Daya resistor: P = I × I × R
+7. Klasifikasi arus Hukum Ohm: RENDAH jika I < 0,5 A, SEDANG jika 0,5 A ≤ I ≤ 2 A, TINGGI jika I > 2 A
+8. Klasifikasi LED: REDUP jika Iled < 10 mA, NORMAL jika 10 mA ≤ Iled ≤ 20 mA, TERLALU TERANG jika Iled > 20 mA
 
 b. KELUARAN
-Nilai tegangan (V), arus (A), atau hambatan (Ohm) hasil perhitungan beserta satuannya
-Kondisi arus: RENDAH, SEDANG, atau TINGGI
-Nilai resistor pembatas LED (Ohm) dan daya resistor (Watt)
-Kondisi LED: REDUP, NORMAL, atau TERLALU TERANG
-Informasi program dan pesan kesalahan jika input tidak sesuai
+1. Nilai tegangan (V), arus (A), atau hambatan (Ohm) hasil perhitungan beserta satuannya
+2. Kondisi arus: RENDAH, SEDANG, atau TINGGI
+3. Nilai resistor pembatas LED (Ohm) dan daya resistor (Watt)
+4. Kondisi LED: REDUP, NORMAL, atau TERLALU TERANG
+5. Informasi program dan pesan kesalahan jika input tidak sesuai
 
 c. Kondisi khusus dan validasi
-Pilihan menu di luar 1 sampai 4: ditolak, tampil pesan error, lalu kembali ke menu.
-Pilihan submenu di luar 1 sampai 3: ditolak dan tampil pesan error.
-Input berupa huruf atau simbol: ditolak dan diminta mengulang.
-Tegangan, arus, dan hambatan bernilai negatif: ditolak dan diminta mengulang.
-Hambatan atau arus bernilai 0 pada rumus pembagian (I = V / R dan R = V / I): ditolak untuk mencegah pembagian dengan nol.
-Tegangan sumber ≤ 0: ditolak.
-Tegangan LED ≤ 0 atau ≥ tegangan sumber: ditolak, karena resistor tidak dapat dihitung.
-Arus LED di luar rentang 1 sampai 30 mA: ditolak.
+1. Pilihan menu di luar 1 sampai 4: ditolak, tampil pesan error, lalu kembali ke menu.
+2. Pilihan submenu di luar 1 sampai 3: ditolak dan tampil pesan error.
+3. Input berupa huruf atau simbol: ditolak dan diminta mengulang.
+4. Tegangan, arus, dan hambatan bernilai negatif: ditolak dan diminta mengulang.
+5. Hambatan atau arus bernilai 0 pada rumus pembagian (I = V / R dan R = V / I): ditolak untuk mencegah pembagian dengan nol.
+6. Tegangan sumber ≤ 0: ditolak.
+7. Tegangan LED ≤ 0 atau ≥ tegangan sumber: ditolak, karena resistor tidak dapat dihitung.
+8. Arus LED di luar rentang 1 sampai 30 mA: ditolak.
 
 ALGORITMA:
 1. Mulai.
