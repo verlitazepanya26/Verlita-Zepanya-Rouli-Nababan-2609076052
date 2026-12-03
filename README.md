@@ -9,7 +9,7 @@ Program Studi: Teknik Elektro
 Mata Kuliah: Algoritma Pemrograman
 Universitas Mulawarman
 
-LATAAR BELAKANG:
+LATAR BELAKANG:
 Dalam bidang Teknik Elektro, Hukum Ohm adalah dasar untuk menghitung hubungan antara tegangan, arus, dan hambatan pada sebuah rangkaian. Salah satu penerapannya yang paling sering ditemui adalah pemasangan LED. LED hanya mampu menerima arus kecil, sekitar 20 mA. Jika LED dihubungkan langsung ke sumber tegangan tanpa hambatan, arus yang mengalir akan terlalu besar sehingga LED cepat panas dan rusak. Karena itu, LED harus dipasang bersama resistor pembatas yang nilainya dihitung terlebih dahulu.
 
 Perhitungan ini jika dilakukan secara manual berulang kali memakan waktu dan mudah terjadi salah hitung, terutama pada konversi satuan dari mA ke A. Oleh karena itu diperlukan program sederhana yang dapat menghitung besaran Hukum Ohm sekaligus menentukan nilai resistor pembatas LED beserta kondisi arusnya. Program dibuat berbasis menu agar mudah digunakan dan dapat dipakai berulang kali tanpa harus dijalankan ulang.
